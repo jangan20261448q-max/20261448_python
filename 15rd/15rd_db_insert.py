@@ -5,8 +5,8 @@ import sqlite3
 conn = sqlite3.connect("school.db")
 cur = conn.cursor()
 
-sql = "INSERT INTO student (name, score) VALUES (?, ?)"
-cur.execute(sql, ("김하늘", 85))
+sql = "INSERT INTO student (name, score,adress) VALUES (?, ?)"
+cur.execute(sql, ("김하늘", 85, "고양시"))
 
 students = [
     ("이바다", 92,  "화성시"), 
